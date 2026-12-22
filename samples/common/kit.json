@@ -2,8 +2,10 @@
   "name": "VCSL (Versilian Community Sample Library)",
   "source": "github.com/sgossner/VCSL @ c1ea7bc",
   "license": "CC0 1.0",
-  "gain": { "congaHigh": 0.45, "congaLow": 0.58, "bongoHigh": 0.31, "bongoLow": 0.35, "claves": 0.41, "cowbell": 0.27, "guiro": 0.11, "tambourine": 0.14, "maracas": 0.12, "cajonBass": 0.92, "cajonSlap": 0.55, "cajonTone": 0.6 },
+  "gain": { "congaHigh": 0.45, "congaLow": 0.58, "bongoHigh": 0.31, "bongoLow": 0.35, "claves": 0.41, "cowbell": 0.27, "guiro": 0.11, "tambourine": 0.14, "maracas": 0.12, "cajonBass": 0.92, "cajonSlap": 0.55, "cajonTone": 0.6, "crash": 0.7, "cymbal": 0.7 },
   "instruments": {
+    "crash": ["crash_cymbal.wav"],
+    "cymbal": ["crash_cymbal.wav"],
     "congaHigh": [
       { "upTo": 0.5, "files": ["Quinto_HitN_v1_rr1_Sum.wav"] },
       { "upTo": 0.85, "files": ["Quinto_HitN_v2_rr1_Sum.wav"] },
