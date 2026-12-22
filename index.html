@@ -13,8 +13,8 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="Vào Nhịp" />
-    <script type="module" crossorigin src="./assets/index-DOJrIyt6.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-P3vGWhQX.css">
+    <script type="module" crossorigin src="./assets/index-CXet-cVo.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B0LiPBSz.css">
   </head>
   <body>
     <main class="app">
@@ -93,16 +93,16 @@
       <div class="pe">
         <div class="pe-seg" id="peTabs" role="group" aria-label="Đoạn"></div>
         <div id="peGrid" class="pe-grid"></div>
-        <div class="pe-foot">
-          <div class="pe-bar">
-            <button id="pePlay" class="pe-play">▶ Nghe thử</button>
-            <div class="pe-seg" id="peForce" role="group" aria-label="Lực gõ khi tick"></div>
-          </div>
-          <div class="pe-bar">
-            <button id="peUndo">↶ Hoàn tác</button>
-            <button id="peClear">Xoá trắng</button>
-            <button id="peReset">Về mẫu gốc</button>
-          </div>
+        <div class="pe-force">
+          <b id="peInst"></b>
+          <div class="pe-seg" id="peForce" role="group" aria-label="Lực gõ khi tick"></div>
+        </div>
+        <div id="pePads" class="pe-pads"></div>
+        <div class="pe-bar">
+          <button id="pePlay" class="pe-play">▶ Nghe thử</button>
+          <button id="peUndo" aria-label="Hoàn tác" title="Hoàn tác">↶</button>
+          <button id="peClear">Xoá hết</button>
+          <button id="peReset">Mẫu gốc</button>
         </div>
       </div>
     </dialog>
@@ -171,8 +171,8 @@
           </li>
           <li>Nút <b>KẾT BÀI</b> (<kbd>E</kbd>): bấm để kết, giữ để dừng ngay (<kbd>X</kbd>).</li>
           <li>
-            Nút <b>Ô nhịp</b> (điệu Bolero): tự tick từng tiếng gõ theo phách, mỗi phách 4 ô. Chọn lực Nhẹ / Vừa / Mạnh
-            rồi chạm ô để tick, chạm lại để bỏ. Tự lưu trên máy này, riêng cho từng bộ tiếng.
+            Nút <b>Ô nhịp</b> (điệu Bolero): tự tick từng tiếng gõ theo phách, mỗi phách 4 ô. Chạm tên tiếng ở
+            bảng trên, chọn lực Nhẹ / Vừa / Mạnh, rồi chạm ô lớn bên dưới để tick, chạm lại để bỏ (màn rộng thì tick thẳng trên bảng). Tự lưu trên máy này, riêng cho từng bộ tiếng.
           </li>
           <li><kbd>1</kbd> / <kbd>2</kbd>: Phiên khúc / Điệp khúc; <kbd>Esc</kbd>: dừng hẳn</li>
           <li><kbd>T</kbd> Gõ tempo, <kbd>+</kbd> / <kbd>−</kbd> Tempo, <kbd>S</kbd> Đổi sang điệu kế tiếp</li>
