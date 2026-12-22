@@ -1,0 +1,49 @@
+{
+  "name": "Virtuosity Drums (Versilian Studios, Karoryfer Samples)",
+  "source": "github.com/sfzinstruments/virtuosity_drums @ 9f04cf9",
+  "license": "CC0 1.0",
+  "gain": { "kick": 0.95, "snare": 0.56, "rim": 0.42, "tomHigh": 0.6, "tomMid": 0.6, "tomLow": 0.6, "hatClosed": 0.2, "hatOpen": 0.21, "ride": 0.42, "crash": 0.4, "splash": 0.4 },
+  "rate": { "tomMid": 0.82 },
+  "instruments": {
+    "kick": [
+      { "upTo": 0.5, "files": ["kick_21.wav", "kick_22.wav"] },
+      { "upTo": 0.85, "files": ["kick_31.wav", "kick_32.wav"] },
+      { "upTo": 1, "files": ["kick_41.wav", "kick_42.wav"] }
+    ],
+    "snare": [
+      { "upTo": 0.5, "files": ["snare_12.wav", "snare_13.wav"] },
+      { "upTo": 0.85, "files": ["snare_22.wav", "snare_23.wav"] },
+      { "upTo": 1, "files": ["snare_32.wav", "snare_33.wav"] }
+    ],
+    "rim": ["xstick_10.wav", "xstick_11.wav"],
+    "tomHigh": [
+      { "upTo": 0.7, "files": ["tomhigh_6.wav", "tomhigh_7.wav"] },
+      { "upTo": 1, "files": ["tomhigh_13.wav", "tomhigh_14.wav"] }
+    ],
+    "tomMid": [
+      { "upTo": 0.7, "files": ["tomhigh_6.wav", "tomhigh_7.wav"] },
+      { "upTo": 1, "files": ["tomhigh_13.wav", "tomhigh_14.wav"] }
+    ],
+    "tomLow": [
+      { "upTo": 0.7, "files": ["tomfloor_6.wav", "tomfloor_7.wav"] },
+      { "upTo": 1, "files": ["tomfloor_13.wav", "tomfloor_14.wav"] }
+    ],
+    "hatClosed": [
+      { "upTo": 0.6, "files": ["hatclosed_31.wav", "hatclosed_32.wav"] },
+      { "upTo": 1, "files": ["hatclosed_41.wav", "hatclosed_42.wav"] }
+    ],
+    "hatOpen": [
+      { "upTo": 0.6, "files": ["hatopen_21.wav", "hatopen_22.wav"] },
+      { "upTo": 1, "files": ["hatopen_31.wav", "hatopen_32.wav"] }
+    ],
+    "ride": [
+      { "upTo": 0.6, "files": ["ride_21.wav", "ride_22.wav"] },
+      { "upTo": 1, "files": ["ride_31.wav", "ride_32.wav"] }
+    ],
+    "crash": [
+      { "upTo": 0.9, "files": ["crash_2.wav"] },
+      { "upTo": 1, "files": ["crash_3.wav"] }
+    ],
+    "splash": ["splash.wav"]
+  }
+}

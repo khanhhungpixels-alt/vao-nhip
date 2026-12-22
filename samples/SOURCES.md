@@ -10,3 +10,11 @@
 - Đã chỉnh sửa: cắt khoảng lặng đầu, chuẩn hoá mức to, cắt đuôi và làm nhỏ dần (`tools/prepare_samples.py`). Bản gốc chưa chỉnh: `samples-src/vcsl/` (không đóng gói vào app).
 - Lưu ý: CC0 không cấp quyền nhãn hiệu; không dùng tên/logo Versilian hay VCSL làm thương hiệu sản phẩm.
 - Rà soát giấy phép: 16/12/2026.
+
+## Bộ Trống jazz (`jazz/`)
+
+- Thư viện: Virtuosity Drums, Versilian Studios và Karoryfer Samples, tay trống Austin McMahon
+- Repo: https://github.com/sfzinstruments/virtuosity_drums, commit 9f04cf9a734527edfbb0a4eee1f674e45bbf71bc
+- Giấy phép: CC0 1.0 Universal (bản sao ở `LICENSE-VIRTUOSITY.txt`). Tải 55 file ngày 22/12/2026, bản gốc ở `samples-src/virtuosity/`.
+- Đã chỉnh sửa (`tools/prepare_jazz.py`): trộn mic gần với mic giữa dàn, chỉnh âm sắc, cắt đuôi. Tom giữa = tom cao hạ cao độ; splash = crash phát nhanh gấp 1,7 rồi cắt ngắn. Không có china.
+- Không dùng tên/logo Virtuosity, Versilian hay Karoryfer làm thương hiệu sản phẩm.
