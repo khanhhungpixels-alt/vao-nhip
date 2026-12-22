@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#121110" />
+    <title>Vào Nhịp: trống đệm cho guitar và ca sĩ</title>
+    <meta name="description" content="Trống đệm cho người chơi guitar và ca sĩ: Bolero, Slow Rock, Rumba… có trống báo, soạn theo bài, bắt nhịp theo ca sĩ." />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Vào Nhịp" />
+    <script type="module" crossorigin src="./assets/index-DkgFozFA.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B-vRQxzx.css">
+  </head>
+  <body>
+    <main class="app">
+      <header class="top">
+        <img class="mark" src="./icons/icon.svg" alt="Vào Nhịp" width="44" height="44" />
+        <div class="modes" role="tablist">
+          <button id="modeFree" role="tab">Chơi tự do</button>
+          <button id="modeSong" role="tab">Theo bài</button>
+        </div>
+        <button id="helpOpen" class="icon-btn" aria-label="Hướng dẫn">?</button>
+      </header>
+
+      <section class="status" aria-live="polite">
+        <div class="warn" id="warnLabel"></div>
+        <div class="section-label" id="sectionLabel">Sẵn sàng</div>
+        <div class="beats" id="beats"></div>
+        <div class="meta">
+          <span id="barLabel">Ô nhịp –</span>
+          <span class="next" id="nextLabel"></span>
+        </div>
+      </section>
+
+      <section class="play">
+        <div class="parts free-only">
+          <button id="partA" class="part"><b>A</b> <span>Phiên khúc</span></button>
+          <button id="partB" class="part"><b>B</b> <span>Điệp khúc</span></button>
+        </div>
+        <div class="song-bar song-only">
+          <select id="songSelect" aria-label="Chọn bài"></select>
+          <button id="songOpen">Soạn bài</button>
+        </div>
+        <button id="main" class="main-btn">
+          <span class="lbl">▶ CHƠI</span>
+          <small class="sub">bấm khi sẵn sàng</small>
+        </button>
+        <div class="live-row">
+          <button id="fill" class="fill free-only">
+            <span class="lbl">TRỐNG BÁO</span>
+            <small class="sub">giữ: báo rồi dừng chờ</small>
+          </button>
+          <button id="ending" class="ending">
+            <span class="lbl">KẾT BÀI</span>
+            <small class="sub">giữ: dừng ngay</small>
+          </button>
+        </div>
+      </section>
+
+      <section class="setup">
+        <div class="setup-row">
+          <button id="styleOpen" class="style-open" aria-haspopup="dialog">
+            <small id="styleMeter">Điệu</small>
+            <span><b id="styleName">Bolero</b> ▾</span>
+          </button>
+          <div class="sounds" id="sounds" role="group" aria-label="Tiếng trống"></div>
+        </div>
+        <div class="setup-row tempo">
+          <button class="step" data-delta="-1" aria-label="Chậm lại">−</button>
+          <div class="tempo-display"><span id="tempoValue">72</span> <small>BPM</small></div>
+          <button class="step" data-delta="1" aria-label="Nhanh lên">+</button>
+          <button id="tap" class="tap">Gõ tempo</button>
+        </div>
+        <div class="kit-info" id="kitInfo" role="status"></div>
+      </section>
+    </main>
+
+    <dialog id="styleDialog" aria-label="Chọn điệu" autofocus>
+      <div class="dlg-head"><h2>Chọn điệu</h2><button data-close>Đóng</button></div>
+      <nav class="styles" id="styles"></nav>
+    </dialog>
+
+    <dialog id="songDialog" class="sheet" aria-label="Soạn bài" autofocus>
+      <div class="dlg-head"><h2>Soạn bài</h2><button data-close>Xong</button></div>
+      <section class="song" id="songPanel">
+        <input id="songName" class="song-name" maxlength="60" placeholder="Tên bài" />
+        <div class="song-info" id="songInfo"></div>
+        <ol class="song-parts" id="songParts"></ol>
+        <div class="song-add" id="songAdd"></div>
+        <div class="song-opts">
+          <label>
+            Báo trước khi đổi đoạn
+            <select id="warnBars">
+              <option value="0">không báo</option>
+              <option value="1">1 ô</option>
+              <option value="2">2 ô</option>
+              <option value="3">3 ô</option>
+              <option value="4">4 ô</option>
+            </select>
+          </label>
+          <label>
+            Hết bài
+            <select id="onEnd">
+              <option value="ending">đánh kết bài</option>
+              <option value="loop">lặp lại từ đầu</option>
+            </select>
+          </label>
+        </div>
+        <div class="song-msg" id="songMsg" role="status"></div>
+        <div class="song-head">
+          <button id="songNew">Bài mới</button>
+          <button id="songCopy">Nhân bản</button>
+          <button id="songDelete">Xoá</button>
+        </div>
+        <div class="song-file">
+          <button id="songExport" title="Tải bài đang chọn về máy thành file .json">⇩ Xuất bài này</button>
+          <button id="songExportAll" title="Tải tất cả bài về một file .json">⇩ Xuất tất cả</button>
+          <button id="songImport" title="Mở file .json đã xuất để thêm bài">⇧ Nhập từ file</button>
+          <input id="songImportFile" type="file" accept=".json,application/json" hidden />
+        </div>
+        <p class="song-note">
+          Đoạn A dùng tiếng trống phiên khúc, B dùng tiếng trống điệp khúc. Bật “Báo” thì ô cuối của đoạn
+          là trống báo dẫn vào đoạn sau. Bật “Dừng” thì hết đoạn trống chốt một phát rồi im, chờ bạn bấm
+          “Vào nhịp” (hoặc đạp pedal) khi ca sĩ vào mới chơi đoạn sau. Bài tự lưu trên máy này; điệu và tempo đang chọn được lưu kèm
+          bài. Sửa bài khi đang chơi sẽ áp dụng từ lần chơi sau. Muốn sao lưu hoặc gửi bài sang máy khác
+          thì bấm Xuất, rồi ở máy kia bấm Nhập từ file; bài nhập được thêm mới, không ghi đè bài đang có.
+        </p>
+      </section>
+    </dialog>
+
+    <dialog id="helpDialog" class="sheet" aria-label="Hướng dẫn" autofocus>
+      <div class="dlg-head"><h2>Hướng dẫn</h2><button data-close>Đóng</button></div>
+      <div class="help">
+        <img class="logo" src="./icons/logo.svg" alt="Vào Nhịp" />
+        <p class="tagline">Trống đệm cho guitar và ca sĩ</p>
+        <ul>
+          <li>
+            Nút <b>CHÍNH</b> (<kbd>Space</kbd>, pedal 2: <kbd>←</kbd> <kbd>↑</kbd> <kbd>Page Up</kbd>, <kbd>G</kbd>):
+            trống tắt thì chơi; trống đang chờ thì vào nhịp; đang chơi thì bắt nhịp. Giữ để dừng hẳn.
+          </li>
+          <li>
+            Nút <b>TRỐNG BÁO</b> (pedal 1: <kbd>Enter</kbd> <kbd>→</kbd> <kbd>↓</kbd> <kbd>Page Down</kbd>, <kbd>F</kbd>):
+            bấm để báo, giữ để báo rồi dừng chờ ca sĩ (<kbd>D</kbd>). Trống đang chờ thì bấm là vào nhịp.
+          </li>
+          <li>Nút <b>KẾT BÀI</b> (<kbd>E</kbd>): bấm để kết, giữ để dừng ngay (<kbd>X</kbd>).</li>
+          <li><kbd>1</kbd> / <kbd>2</kbd>: Phiên khúc / Điệp khúc; <kbd>Esc</kbd>: dừng hẳn</li>
+          <li><kbd>T</kbd> Gõ tempo, <kbd>+</kbd> / <kbd>−</kbd> Tempo, <kbd>S</kbd> Đổi sang điệu kế tiếp</li>
+          <li>
+            Bắt nhịp: bấm đúng phách 1 khi ca sĩ vào, trống về phách 1 ngay lúc bấm. Gõ tiếp 2–3 lần theo
+            từng phách để chỉnh luôn tempo. Giữ nút − / + để đổi tempo nhanh.
+          </li>
+        </ul>
+        <p>
+          Trống báo vào ngay tại phách đang chơi và chạy tới hết ô, rồi vào phách 1 ô sau (bấm khi chỉ
+          còn chưa tới 1 phách thì báo trọn ô kế tiếp). Bấm A/B là đổi ngay sang phiên khúc / điệp khúc,
+          không báo; đang báo mà bấm A/B thì báo xong sẽ vào đoạn đó. Đổi điệu khi đang chơi thì điệu mới vào ở đầu ô nhịp sau, tempo về mức
+          mặc định của điệu đó. Pedal lật trang Bluetooth thường gửi các phím mũi tên hoặc Page Up/Down nên
+          dùng được luôn.
+        </p>
+      </div>
+    </dialog>
+  </body>
+</html>

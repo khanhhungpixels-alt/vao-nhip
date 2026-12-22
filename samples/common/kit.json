@@ -1,0 +1,58 @@
+{
+  "name": "VCSL (Versilian Community Sample Library)",
+  "source": "github.com/sgossner/VCSL @ c1ea7bc",
+  "license": "CC0 1.0",
+  "gain": { "congaHigh": 0.45, "congaLow": 0.58, "bongoHigh": 0.31, "bongoLow": 0.35, "claves": 0.41, "cowbell": 0.27, "guiro": 0.11, "tambourine": 0.14, "maracas": 0.12, "cajonBass": 0.92, "cajonSlap": 0.55, "cajonTone": 0.6 },
+  "instruments": {
+    "congaHigh": [
+      { "upTo": 0.5, "files": ["Quinto_HitN_v1_rr1_Sum.wav"] },
+      { "upTo": 0.85, "files": ["Quinto_HitN_v2_rr1_Sum.wav"] },
+      { "upTo": 1, "files": ["Quinto_HitN_v3_rr1_Sum.wav"] }
+    ],
+    "congaLow": [
+      { "upTo": 0.5, "files": ["Tumba_HitN_v1_rr1_Sum.wav"] },
+      { "upTo": 0.85, "files": ["Tumba_HitN_v2_rr1_Sum.wav"] },
+      { "upTo": 1, "files": ["Tumba_HitN_v4_rr1_Sum.wav"] }
+    ],
+    "bongoHigh": [
+      { "upTo": 0.5, "files": ["BongoH_Hit1_v1_rr1_Mid.wav"] },
+      { "upTo": 0.85, "files": ["BongoH_Hit1_v2_rr1_Mid.wav"] },
+      { "upTo": 1, "files": ["BongoH_Hit1_v3_rr1_Mid.wav"] }
+    ],
+    "bongoLow": [
+      { "upTo": 0.5, "files": ["BongoL_Hit1_v1_rr1_Mid.wav"] },
+      { "upTo": 0.85, "files": ["BongoL_Hit1_v2_rr1_Mid.wav"] },
+      { "upTo": 1, "files": ["BongoL_Hit1_v3_rr1_Mid.wav"] }
+    ],
+    "claves": [
+      { "upTo": 0.5, "files": ["Claves1_Hit_v1_rr1_Mid.wav"] },
+      { "upTo": 0.85, "files": ["Claves1_Hit_v2_rr1_Mid.wav"] },
+      { "upTo": 1, "files": ["Claves1_Hit_v3_rr1_Mid.wav"] }
+    ],
+    "cowbell": [
+      { "upTo": 0.7, "files": ["Cowbell1_Hit_v2_rr1_Mid.wav"] },
+      { "upTo": 1, "files": ["Cowbell1_Hit_v3_rr1_Mid.wav"] }
+    ],
+    "guiro": ["Guiro_Hit_rr1_Mid.wav", "Guiro_Hit_rr2_Mid.wav"],
+    "maracas": ["Mid_ShakerHighFaster_Down_rr1.wav", "Mid_ShakerHighFaster_Up_rr1.wav", "Mid_ShakerHighFaster_Down_rr2.wav", "Mid_ShakerHighFaster_Up_rr2.wav"],
+    "cajonBass": [
+      { "upTo": 0.5, "files": ["Cajon_hit3_p_rr1.wav", "Cajon_hit3_p_rr2.wav"] },
+      { "upTo": 0.85, "files": ["Cajon_hit3_mp_rr1.wav", "Cajon_hit3_mp_rr2.wav"] },
+      { "upTo": 1, "files": ["Cajon_hit3_f_rr1.wav", "Cajon_hit3_f_rr2.wav"] }
+    ],
+    "cajonSlap": [
+      { "upTo": 0.5, "files": ["Cajon_hit1_mp_rr1.wav", "Cajon_hit1_mp_rr2.wav"] },
+      { "upTo": 0.85, "files": ["Cajon_hit1_f_rr1.wav", "Cajon_hit1_f_rr2.wav"] },
+      { "upTo": 1, "files": ["Cajon_hit1_fff_rr1.wav", "Cajon_hit1_fff_rr2.wav"] }
+    ],
+    "cajonTone": [
+      { "upTo": 0.5, "files": ["Cajon_hit2_pp_rr1.wav", "Cajon_hit2_pp_rr2.wav"] },
+      { "upTo": 0.85, "files": ["Cajon_hit2_mp_rr1.wav", "Cajon_hit2_mp_rr2.wav"] },
+      { "upTo": 1, "files": ["Cajon_hit2_f_rr1.wav", "Cajon_hit2_f_rr2.wav"] }
+    ],
+    "tambourine": [
+      { "upTo": 0.6, "files": ["Tamb1_Hit_v1_rr1_Mid.wav"] },
+      { "upTo": 1, "files": ["Tamb1_Hit_v2_rr1_Mid.wav"] }
+    ]
+  }
+}

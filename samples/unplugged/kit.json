@@ -1,0 +1,35 @@
+{
+  "name": "VCSL (Versilian Community Sample Library)",
+  "source": "github.com/sgossner/VCSL @ c1ea7bc",
+  "license": "CC0 1.0",
+  "gain": { "kick": 0.92, "snare": 0.23, "rim": 0.22, "hatClosed": 0.13, "hatOpen": 0.19, "crash": 0.45, "tomHigh": 0.71, "tomMid": 0.63, "tomLow": 0.6 },
+  "rate": { "rim": 1.15, "tomHigh": 1.2 },
+  "instruments": {
+    "kick": [
+      { "upTo": 0.5, "files": ["Cajon_hit3_p_rr1.wav", "Cajon_hit3_p_rr2.wav"] },
+      { "upTo": 0.85, "files": ["Cajon_hit3_mp_rr1.wav", "Cajon_hit3_mp_rr2.wav"] },
+      { "upTo": 1, "files": ["Cajon_hit3_f_rr1.wav", "Cajon_hit3_f_rr2.wav"] }
+    ],
+    "snare": [
+      { "upTo": 0.5, "files": ["Cajon_hit1_mp_rr1.wav", "Cajon_hit1_mp_rr2.wav"] },
+      { "upTo": 0.85, "files": ["Cajon_hit1_f_rr1.wav", "Cajon_hit1_f_rr2.wav"] },
+      { "upTo": 1, "files": ["Cajon_hit1_fff_rr1.wav", "Cajon_hit1_fff_rr2.wav"] }
+    ],
+    "rim": ["Cajon_hit1_mp_rr1.wav", "Cajon_hit1_mp_rr2.wav"],
+    "hatClosed": ["Mid_ShakerLowFaster_Down_rr1.wav", "Mid_ShakerLowFaster_Up_rr1.wav", "Mid_ShakerLowFaster_Down_rr2.wav", "Mid_ShakerLowFaster_Up_rr2.wav"],
+    "hatOpen": ["Mid_ShakerDouble_Down_rr1.wav", "Mid_ShakerDouble_Down_rr2.wav"],
+    "crash": ["Tamb1_Shake_rr1_Mid.wav", "Tamb1_Shake_rr2_Mid.wav"],
+    "tomHigh": [
+      { "upTo": 0.7, "files": ["Cajon_hit2_mp_rr1.wav", "Cajon_hit2_mp_rr2.wav"] },
+      { "upTo": 1, "files": ["Cajon_hit2_f_rr1.wav", "Cajon_hit2_f_rr2.wav"] }
+    ],
+    "tomMid": [
+      { "upTo": 0.7, "files": ["Cajon_hit2_mp_rr1.wav", "Cajon_hit2_mp_rr2.wav"] },
+      { "upTo": 1, "files": ["Cajon_hit2_f_rr1.wav", "Cajon_hit2_f_rr2.wav"] }
+    ],
+    "tomLow": [
+      { "upTo": 0.7, "files": ["Cajon_hit2_pp_rr1.wav", "Cajon_hit2_pp_rr2.wav"] },
+      { "upTo": 1, "files": ["Cajon_hit3_mp_rr1.wav", "Cajon_hit3_mp_rr2.wav"] }
+    ]
+  }
+}
