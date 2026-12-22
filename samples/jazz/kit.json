@@ -6,9 +6,9 @@
   "rate": { "tomMid": 0.82 },
   "instruments": {
     "kick": [
-      { "upTo": 0.5, "files": ["kick_21.wav", "kick_22.wav"] },
-      { "upTo": 0.85, "files": ["kick_31.wav", "kick_32.wav"] },
-      { "upTo": 1, "files": ["kick_41.wav", "kick_42.wav"] }
+      { "upTo": 0.5, "files": ["kickdeep_21.wav", "kickdeep_22.wav"] },
+      { "upTo": 0.85, "files": ["kickdeep_31.wav", "kickdeep_32.wav"] },
+      { "upTo": 1, "files": ["kickdeep_41.wav", "kickdeep_42.wav"] }
     ],
     "snare": [
       { "upTo": 0.5, "files": ["snare_12.wav", "snare_13.wav"] },
